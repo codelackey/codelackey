@@ -1,4 +1,12 @@
-## Hi there 👋
+## codelackey profile home
+
+Piebald collection of stuff resides here.
+
+---
+
+### Attribution
+*Avatar Oriole illustration by longtime Baltimore Sun cartoonist Jim Hartzell.*
+
 
 <!--
 **codelackey/codelackey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
